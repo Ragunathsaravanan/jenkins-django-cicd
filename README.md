@@ -1,3 +1,4 @@
+
 # RPS Fighter — React + Vite + Jenkins CI/CD
 
 React conversion of the Rock-Paper-Scissors Fighter game. Gameplay keeps the three moves, random computer move, match/win/loss/tie statistics, five-hit battle, restart, and animated fighters. It can use the original repository's image assets.
@@ -50,3 +51,5 @@ Replace `YOUR-USERNAME` with your GitHub username.
 Pipeline: Git checkout → npm install → npm test → npm run build → copy `dist` into `C:\JenkinsDeploy\rps-fighter`.
 
 To serve the deployed static site, install a static server once with `npm install -g serve`, then run `serve C:\JenkinsDeploy\rps-fighter`.
+# jenkins-django-cicd
+>>>>>>> 4afc45f38f7c6b78aac1cfcab785d4987083cad2
